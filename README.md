@@ -1,6 +1,11 @@
 # OneFeedAPI Creator Desk · 自媒体编辑工作流
 
 用现有素材做编辑决策。每个技能有可手算的验收样例，默认离线，无需凭据。
+
+在本地运行 `python3 check.py` 可复算下方五个案例。也可运行 `python3 -m unittest` 检查空样本、重复 ID、零毛利和缺失时间戳。
+
+Run `python3 check.py` to reproduce all five examples offline. Run `python3 -m unittest` for edge cases.
+
 Use saved inputs only. Each workflow includes a worked example. No keys or live calls required.
 
 ## [爆款选题证据核验 · Validate an editorial pitch](pitch-evidence/SKILL.md)
