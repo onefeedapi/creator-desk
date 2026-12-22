@@ -1,0 +1,54 @@
+# OneFeedAPI Creator Desk · 自媒体编辑工作流
+
+用现有素材做编辑决策。每个技能有可手算的验收样例，默认离线，无需凭据。
+Use saved inputs only. Each workflow includes a worked example. No keys or live calls required.
+
+## [爆款选题证据核验 · Validate an editorial pitch](pitch-evidence/SKILL.md)
+
+A single breakout clip can distort a topic ranking. Report unique authors and rerun the median without the top clip.
+
+同一作者的两条视频播放 100 和 9000，另一作者播放 120。三条作品、两位作者，移除 9000 后中位数为 110。应核查异常高点，不能据此断言整个品类上涨。
+
+`npx skills add onefeedapi/creator-desk --skill pitch-evidence`
+
+[查看方法](https://onefeedapi.com/zh/answers/keyword-viral-content-ranking-api/?utm_source=github&utm_medium=readme&utm_campaign=creator-desk&utm_content=pitch-evidence) · [Guide](https://onefeedapi.com/answers/keyword-viral-content-ranking-api/?utm_source=github&utm_medium=readme&utm_campaign=creator-desk&utm_content=pitch-evidence)
+
+## [星图投放保本测算 · Estimate sponsorship break-even](sponsor-break-even/SKILL.md)
+
+Include licensing fees and round required orders up before calculating the conversion threshold.
+
+报价 2400 元，授权 300 元，单笔贡献 41 元，中位播放量 11000。至少 66 单，约为播放量的 0.60%。这里计算的是门槛，未承诺实际销量。
+
+`npx skills add onefeedapi/creator-desk --skill sponsor-break-even`
+
+[查看方法](https://onefeedapi.com/zh/answers/douyin-xingtu-api/?utm_source=github&utm_medium=readme&utm_campaign=creator-desk&utm_content=sponsor-break-even) · [Guide](https://onefeedapi.com/answers/douyin-xingtu-api/?utm_source=github&utm_medium=readme&utm_campaign=creator-desk&utm_content=sponsor-break-even)
+
+## [话题重叠度与新增素材 · Measure overlap between two hashtag samples](hashtag-overlap/SKILL.md)
+
+Compare unique video IDs before expanding a research sample. Preserve leading zeroes.
+
+甲组 01、02、02；乙组 02、03、04。并集 4 条，重合 1 条，占 25%。乙组新增 03、04。
+
+`npx skills add onefeedapi/creator-desk --skill hashtag-overlap`
+
+[查看方法](https://onefeedapi.com/zh/apis/douyin/hashtags/videos/list/?utm_source=github&utm_medium=readme&utm_campaign=creator-desk&utm_content=hashtag-overlap) · [Guide](https://onefeedapi.com/apis/douyin/hashtags/videos/list/?utm_source=github&utm_medium=readme&utm_campaign=creator-desk&utm_content=hashtag-overlap)
+
+## [公众号修订与转载核对 · Track revisions across article snapshots](wechat-reissue/SKILL.md)
+
+Treat a changed headline and a new article as separate events. Do not infer deletion from a partial feed.
+
+旧表 A 是春季指南，B 是采购单。新表 A 是春季指南第二版，C 是采购单。A 为标题变化，C 是新增链接，B 本次未见。B 与 C 需人工核对正文。
+
+`npx skills add onefeedapi/creator-desk --skill wechat-reissue`
+
+[查看方法](https://onefeedapi.com/zh/guides/wechat-official-account-articles/?utm_source=github&utm_medium=readme&utm_campaign=creator-desk&utm_content=wechat-reissue) · [Guide](https://onefeedapi.com/guides/wechat-official-account-articles/?utm_source=github&utm_medium=readme&utm_campaign=creator-desk&utm_content=wechat-reissue)
+
+## [视频号字幕时间轴验收 · Check caption timing before publishing](caption-review/SKILL.md)
+
+Flag overlapping or out-of-range captions and retain the original text for review.
+
+视频 6 秒。第一段 0 到 2.5 秒，第二段 2.3 到 6.1 秒。重叠 200 毫秒，末尾越界 100 毫秒。交付待核对序号 2，保留原字幕。
+
+`npx skills add onefeedapi/creator-desk --skill caption-review`
+
+[查看方法](https://onefeedapi.com/zh/tools/wechat-channels-transcript/?utm_source=github&utm_medium=readme&utm_campaign=creator-desk&utm_content=caption-review) · [Guide](https://onefeedapi.com/tools/wechat-channels-transcript/?utm_source=github&utm_medium=readme&utm_campaign=creator-desk&utm_content=caption-review)
