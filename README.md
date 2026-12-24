@@ -1,8 +1,20 @@
 # OneFeedAPI Creator Desk · 自媒体编辑工作流
 
-跨平台内容研究按请求分别结算。失败的请求不扣费，已成功的页面仍独立计费。成功返回空列表可能产生费用。重试前先核对请求号和[价目表](https://onefeedapi.com/zh/pricing/)。
+## 从已有文件开始 · Start with saved files
 
-Failed requests are free. Previously successful pages are billed individually, including empty pages where applicable. Check the request ID and [pricing](https://onefeedapi.com/pricing/) before retrying.
+| 输入 / Input | 需要回答的问题 / Decision |
+| --- | --- |
+| [字幕与片长 / Captions and runtime](caption-review/SKILL.md) | 字幕越界或重叠了吗？ / Which cues need review? |
+| [两份话题导出 / Two hashtag exports](hashtag-overlap/SKILL.md) | 第二组新增几条？ / How many videos are new to the sample? |
+| [历史报价 / Campaign quote](sponsor-break-even/SKILL.md) | 保本至少要几单？ / How many orders cover costs? |
+| [两版文章 / Article snapshots](wechat-reissue/SKILL.md) | 改了标题还是新文章？ / Was the same article renamed? |
+| [作品数据 / Video metrics](pitch-evidence/SKILL.md) | 去掉最高播放量后结论还成立吗？ / Does the pitch survive removal of the top clip? |
+
+仅列出可选技能 / Preview the available skills with `npx skills add onefeedapi/creator-desk --list`.
+
+如另外发起实时查询，按请求分别结算。失败的请求不扣费，已成功的页面仍独立计费。成功返回空列表可能产生费用。重试前先核对请求号和[价目表](https://onefeedapi.com/zh/pricing/)。
+
+For optional live queries, failed requests are free. Previously successful pages are billed individually, including empty pages where applicable. Check the request ID and [pricing](https://onefeedapi.com/pricing/) before retrying.
 
 用现有素材做编辑决策。每个技能有可手算的验收样例，默认离线，无需凭据。
 
