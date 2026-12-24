@@ -1,5 +1,9 @@
 # OneFeedAPI Creator Desk · 自媒体编辑工作流
 
+跨平台内容研究按请求分别结算。失败的请求不扣费，已成功的页面仍独立计费。成功返回空列表可能产生费用。重试前先核对请求号和[价目表](https://onefeedapi.com/zh/pricing/)。
+
+Failed requests are free. Previously successful pages are billed individually, including empty pages where applicable. Check the request ID and [pricing](https://onefeedapi.com/pricing/) before retrying.
+
 用现有素材做编辑决策。每个技能有可手算的验收样例，默认离线，无需凭据。
 
 在本地运行 `python3 check.py` 可复算下方五个案例。也可运行 `python3 -m unittest` 检查空样本、重复 ID、零毛利和缺失时间戳。
