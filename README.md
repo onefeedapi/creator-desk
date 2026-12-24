@@ -61,3 +61,7 @@ Flag overlapping or out-of-range captions and retain the original text for revie
 `npx skills add onefeedapi/creator-desk --skill caption-review`
 
 [查看方法](https://onefeedapi.com/zh/tools/wechat-channels-transcript/?utm_source=github&utm_medium=readme&utm_campaign=creator-desk&utm_content=caption-review) · [Guide](https://onefeedapi.com/tools/wechat-channels-transcript/?utm_source=github&utm_medium=readme&utm_campaign=creator-desk&utm_content=caption-review)
+
+[用公众号文章搜索准备一组素材](https://onefeedapi.com/console/?utm_source=github&utm_medium=readme&utm_campaign=creator-desk&capability=wechat.posts.search) · [Prepare a WeChat search](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=readme&utm_campaign=creator-desk&capability=wechat.posts.search)
+
+只需已有样本时，直接用上面的离线练习。Opening the console does not run a search.
