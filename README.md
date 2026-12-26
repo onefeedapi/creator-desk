@@ -1,5 +1,7 @@
 # OneFeedAPI Creator Desk · 自媒体编辑工作流
 
+[English · Five Python reports for RedNote, Douyin, WeChat, social listening and subtitles](RESEARCH.md)
+
 ## 从已有文件开始 · Start with saved files
 
 | 输入 / Input | 需要回答的问题 / Decision |

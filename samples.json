@@ -1,0 +1,7 @@
+{
+ "rednote":[{"id":"01","metrics":{"likes":80,"favorites":32}},{"id":"02","metrics":{"likes":0}}],
+ "douyin":{"before":[{"id":"11"}],"after":[{"id":"11"},{"id":"12","title":"Cycling in the rain"},{"id":"12"}]},
+ "wechat":[{"id":"a","title":"Coffee report","url":"https://example.org/a"},{"id":"a","title":"Reposted","url":"https://example.org/a"}],
+ "listening":{"rednote":[{"id":"1","text":"价格 价格 配送"}],"douyin":[{"id":"1","text":"Delivery quality"}]},
+ "transcript":{"data":{"item":{"segments":[{"start":1.9,"end":3.1,"text":"Hello"}]}}}
+}
